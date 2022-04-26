@@ -6,7 +6,7 @@
 
 :stop_sign: **Blocages**
 
-- 
+- Perte de l'année 0 dans les data pour les modèles: https://github.com/inrae/diades.atlas/issues/109
 
 :thumbsup: **A valider**
 
