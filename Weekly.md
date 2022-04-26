@@ -10,7 +10,10 @@
 
 :thumbsup: **A valider**
 
-- 
+- J'ai créé une vignette pour présenter comment interroger la base de données en SQL et pas dans R.
+Je te laisse découvrir cette vignette : https://inrae.github.io/diades.atlas/articles/aa-a-exploration_data.html
+  + Valider l'issue en lien: https://github.com/inrae/diades.atlas/issues/108
+
 
 :spiral_notepad: **En cours**
 
