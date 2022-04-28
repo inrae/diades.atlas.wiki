@@ -2,11 +2,15 @@
 
 :heavy_check_mark: **Réalisé**
 
-- 
+- [onglet 3] selectionner les années > 0 dans la sélection des sorties du modèle https://github.com/inrae/diades.atlas/issues/#92
+- Onglet 3 visualiser le nom du bassin versant selectionné https://github.com/inrae/diades.atlas/issues/83
+- Remplir manuellement inst/translation_iucn.csv https://github.com/inrae/diades.atlas/issues/100
+- onglet 3: amélioration du rendu des resultats du modèle https://github.com/inrae/diades.atlas/issues/#87 
 
 :stop_sign: **Blocages**
 
 - Perte de l'année 0 dans les data pour les modèles: https://github.com/inrae/diades.atlas/issues/109
+- Google Analytics ou Matomo ? https://github.com/inrae/diades.atlas/issues/88
 
 :thumbsup: **A valider**
 
@@ -17,9 +21,9 @@ Je te laisse découvrir cette vignette : https://inrae.github.io/diades.atlas/ar
 
 :spiral_notepad: **En cours**
 
-- https://github.com/inrae/diades.atlas/issues/3
-- https://github.com/inrae/diades.atlas/issues/91
-- https://github.com/inrae/diades.atlas/issues/95
+- [Translation] Meta - How to translate and update translation https://github.com/inrae/diades.atlas/issues/3
+- Se séparer de Google Sheets https://github.com/inrae/diades.atlas/issues/91
+- [Translation] Make sure documentation is clear https://github.com/inrae/diades.atlas/issues/95
 
 :information_source: Informations
 
