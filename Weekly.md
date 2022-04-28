@@ -17,7 +17,9 @@ Je te laisse découvrir cette vignette : https://inrae.github.io/diades.atlas/ar
 
 :spiral_notepad: **En cours**
 
-- 
+- https://github.com/inrae/diades.atlas/issues/3
+- https://github.com/inrae/diades.atlas/issues/91
+- https://github.com/inrae/diades.atlas/issues/95
 
 :information_source: Informations
 
