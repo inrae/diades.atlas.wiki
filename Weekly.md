@@ -1,4 +1,4 @@
-# En cours - 2022-04-29
+# En cours - 2022-05-06
 
 :heavy_check_mark: **Réalisé**
 
@@ -24,6 +24,7 @@ Je te laisse découvrir cette vignette : https://inrae.github.io/diades.atlas/ar
 - [Translation] Meta - How to translate and update translation https://github.com/inrae/diades.atlas/issues/3
 - Se séparer de Google Sheets https://github.com/inrae/diades.atlas/issues/91
 - [Translation] Make sure documentation is clear https://github.com/inrae/diades.atlas/issues/95
+- [Page 4] Exploration des requêtes des modèles https://github.com/inrae/diades.atlas/issues/19
 
 :information_source: Informations
 
