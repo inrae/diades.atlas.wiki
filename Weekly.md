@@ -6,6 +6,10 @@
 - Onglet 3 visualiser le nom du bassin versant selectionné https://github.com/inrae/diades.atlas/issues/83
 - Remplir manuellement inst/translation_iucn.csv https://github.com/inrae/diades.atlas/issues/100
 - onglet 3: amélioration du rendu des resultats du modèle https://github.com/inrae/diades.atlas/issues/#87 
+- [Translation] Meta - How to translate and update translation https://github.com/inrae/diades.atlas/issues/3
+- Se séparer de Google Sheets https://github.com/inrae/diades.atlas/issues/91
+- [Translation] Make sure documentation is clear https://github.com/inrae/diades.atlas/issues/95
+- Nouvelles bulles d'aide et apparence: https://github.com/inrae/diades.atlas/issues/111
 
 :stop_sign: **Blocages**
 
@@ -17,13 +21,11 @@
 - J'ai créé une vignette pour présenter comment interroger la base de données en SQL et pas dans R.
 Je te laisse découvrir cette vignette : https://inrae.github.io/diades.atlas/articles/aa-a-exploration_data.html
   + Valider l'issue en lien: https://github.com/inrae/diades.atlas/issues/108
-
+- Nouvelles bulles d'aide et apparence: https://github.com/inrae/diades.atlas/issues/111
+- [Translation] Meta - How to translate and update translation https://github.com/inrae/diades.atlas/issues/3
 
 :spiral_notepad: **En cours**
 
-- [Translation] Meta - How to translate and update translation https://github.com/inrae/diades.atlas/issues/3
-- Se séparer de Google Sheets https://github.com/inrae/diades.atlas/issues/91
-- [Translation] Make sure documentation is clear https://github.com/inrae/diades.atlas/issues/95
 - [Page 4] Exploration des requêtes des modèles https://github.com/inrae/diades.atlas/issues/19
 
 :information_source: Informations
