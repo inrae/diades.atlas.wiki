@@ -1,4 +1,31 @@
-# En cours - 2022-05-06
+# En cours 
+
+:heavy_check_mark: **Réalisé**
+
+- Ajout fonctionnalité : A valider par le client (lien vers issue #xxx)
+- Fix typo : Interne (issue #xxx)
+
+:stop_sign: **Blocages**
+
+- Problème de géométrie dans la carto rectangle: https://github.com/inrae/diades.atlas/issues/67#issuecomment-1144977452
+
+:thumbsup: **A valider**
+
+- besoin de validation client (lien vers issue)
+
+:spiral_notepad: **En cours**
+
+- Ajout fonctionnalité (issue #xxx)
+
+:information_source: Informations
+
+- Des choses à ajouter ?
+ 
+:calendar: **Prochains créneaux**
+
+- Lundi 25 avril pour Toto et Zaza
+
+# 2022-05-06
 
 :heavy_check_mark: **Réalisé**
 
