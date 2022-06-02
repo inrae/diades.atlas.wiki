@@ -7,6 +7,7 @@
 - Les simulations sont utilisables dans l'interface Shiny: https://github.com/inrae/diades.atlas/issues/127
 - Les simulations peuvent utiliser le scenario rcp45: https://github.com/inrae/diades.atlas/issues/127
 - vérification de l'utilisation de la géométrie la plus simplifiée: https://github.com/inrae/diades.atlas/issues/67#issuecomment-1144977452
+- Retrait des bulles d'aide sur le choix de l'espèce dans toutes les pages
 
 :stop_sign: **Blocages**
 
