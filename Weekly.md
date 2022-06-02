@@ -8,6 +8,7 @@
 :stop_sign: **Blocages**
 
 - Problème de géométrie dans la carto rectangle: https://github.com/inrae/diades.atlas/issues/67#issuecomment-1144977452
+- faut-il fixer les limites des mortalités, sachant la nouvelle apparence dans l'app: https://github.com/inrae/diades.atlas/issues/125
 
 :thumbsup: **A valider**
 
