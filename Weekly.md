@@ -3,6 +3,9 @@
 :heavy_check_mark: **Réalisé**
 
 - Tests unitaires valides pour les sorties du modèle: https://github.com/inrae/diades.atlas/issues/120
+- Les simulations fonctionnent dans un Rmd dans data-raw: https://github.com/inrae/diades.atlas/issues/127
+- Les simulations sont utilisables dans l'interface Shiny: https://github.com/inrae/diades.atlas/issues/127
+- Les simulations peuvent utiliser le scenario rcp45
 
 :stop_sign: **Blocages**
 
