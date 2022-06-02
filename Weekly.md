@@ -2,17 +2,20 @@
 
 :heavy_check_mark: **Réalisé**
 
-- Ajout fonctionnalité : A valider par le client (lien vers issue #xxx)
-- Fix typo : Interne (issue #xxx)
+- Tests unitaires valides pour les sorties du modèle: https://github.com/inrae/diades.atlas/issues/120
 
 :stop_sign: **Blocages**
 
 - Problème de géométrie dans la carto rectangle: https://github.com/inrae/diades.atlas/issues/67#issuecomment-1144977452
 - faut-il fixer les limites des mortalités, sachant la nouvelle apparence dans l'app: https://github.com/inrae/diades.atlas/issues/125
+- On reste sur GoogleAnalytics? https://github.com/inrae/diades.atlas/issues/88
 
 :thumbsup: **A valider**
 
-- besoin de validation client (lien vers issue)
+- Nouvelle apparence des bulles d'aide: https://github.com/inrae/diades.atlas/issues/111
+- Utilisation des csv dans Git puor les traductions: https://github.com/inrae/diades.atlas/issues/91
+- Doc: comment utiliser SQL avec {dplyr}: https://github.com/inrae/diades.atlas/issues/108
+- Valider la page 4: https://github.com/inrae/diades.atlas/issues/127
 
 :spiral_notepad: **En cours**
 
