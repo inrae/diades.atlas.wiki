@@ -1,11 +1,12 @@
-# En cours 
+# 2022-06-02
 
 :heavy_check_mark: **Réalisé**
 
 - Tests unitaires valides pour les sorties du modèle: https://github.com/inrae/diades.atlas/issues/120
 - Les simulations fonctionnent dans un Rmd dans data-raw: https://github.com/inrae/diades.atlas/issues/127
 - Les simulations sont utilisables dans l'interface Shiny: https://github.com/inrae/diades.atlas/issues/127
-- Les simulations peuvent utiliser le scenario rcp45
+- Les simulations peuvent utiliser le scenario rcp45: https://github.com/inrae/diades.atlas/issues/127
+- vérification de l'utilisation de la géométrie la plus simplifiée: https://github.com/inrae/diades.atlas/issues/67#issuecomment-1144977452
 
 :stop_sign: **Blocages**
 
@@ -22,15 +23,15 @@
 
 :spiral_notepad: **En cours**
 
-- Ajout fonctionnalité (issue #xxx)
+- Slide pour la conf: https://github.com/inrae/diades.atlas/issues/110
 
 :information_source: Informations
 
-- Des choses à ajouter ?
+- x
  
 :calendar: **Prochains créneaux**
 
-- Lundi 25 avril pour Toto et Zaza
+- x
 
 # 2022-05-06
 
