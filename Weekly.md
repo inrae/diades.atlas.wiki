@@ -3,6 +3,7 @@
 :heavy_check_mark: **Réalisé**
 
 - Build DOcker dans Actions: https://github.com/inrae/diades.atlas/issues/128
+- Intégré Traductions FR: https://github.com/inrae/diades.atlas/pull/129
 
 # 2022-06-02
 
