@@ -4,6 +4,11 @@
 
 - Build DOcker dans Actions: https://github.com/inrae/diades.atlas/issues/128
 - Intégré Traductions FR: https://github.com/inrae/diades.atlas/pull/129
+- Userguide: https://github.com/inrae/diades.atlas/issues/90
+
+:thumbsup: **A valider**
+
+- Userguide: https://github.com/inrae/diades.atlas/issues/90
 
 # 2022-06-02
 
