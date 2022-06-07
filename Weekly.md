@@ -12,6 +12,10 @@
 - Userguide: https://github.com/inrae/diades.atlas/issues/90
 - Slides de la prez: https://github.com/inrae/diades.atlas/issues/110
 
+:stop_sign: **Blocages**
+
+- https://github.com/inrae/diades.atlas/issues/67
+
 # 2022-06-02
 
 :heavy_check_mark: **Réalisé**
