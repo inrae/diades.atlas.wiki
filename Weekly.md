@@ -6,11 +6,14 @@
 - Intégré Traductions FR: https://github.com/inrae/diades.atlas/pull/129
 - Userguide: https://github.com/inrae/diades.atlas/issues/90
 - Slides de la prez: https://github.com/inrae/diades.atlas/issues/110
+- Les instructions pour récupérer le package et l'utiliser pour des explorations sont dans le README: https://github.com/inrae/diades.atlas#readme
+- Les commandes simples d'exploration de la base de données sont dans ce Rmd: data-raw/aa-a-exploration_data.Rmd.
 
 :thumbsup: **A valider**
 
 - Userguide: https://github.com/inrae/diades.atlas/issues/90
 - Slides de la prez: https://github.com/inrae/diades.atlas/issues/110
+- Les instructions pour récupérer le package et l'utiliser pour des explorations: https://github.com/inrae/diades.atlas/issues/69
 
 :stop_sign: **Blocages**
 
