@@ -8,6 +8,7 @@
 - Slides de la prez: https://github.com/inrae/diades.atlas/issues/110
 - Les instructions pour récupérer le package et l'utiliser pour des explorations sont dans le README: https://github.com/inrae/diades.atlas#readme
 - Les commandes simples d'exploration de la base de données sont dans ce Rmd: data-raw/aa-a-exploration_data.Rmd.
+- Le rapport de tests unitaires est à jour: https://inrae.github.io/diades.atlas/articles/tests_and_coverage.html
 
 :thumbsup: **A valider**
 
