@@ -25,6 +25,10 @@
 - Suivi de l'application: https://github.com/inrae/diades.atlas/issues/88
 - Faut-il fixer les limites des mortalités, sachant la nouvelle apparence dans l'app: https://github.com/inrae/diades.atlas/issues/125
 
+:information_source: Informations
+
+- Pour la suite, nous aurons besoin de définir les priorités, les temps de développement et le budget.
+
 # 2022-06-02
 
 :heavy_check_mark: **Réalisé**
