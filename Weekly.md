@@ -10,6 +10,7 @@
 - Les commandes simples d'exploration de la base de données sont dans ce Rmd: data-raw/aa-a-exploration_data.Rmd.
 - Le rapport de tests unitaires est à jour: https://inrae.github.io/diades.atlas/articles/tests_and_coverage.html
 - Ajout numéros de version dans le footer: https://github.com/inrae/diades.atlas/issues/112
+- Multi-users pour la page 4: https://github.com/inrae/diades.atlas/issues/133
 
 :thumbsup: **A valider**
 
@@ -19,6 +20,7 @@
 - Nouvelle apparence des bulles d'aide: https://github.com/inrae/diades.atlas/issues/111
 - Sorties de simulation sur la page 4: https://github.com/inrae/diades.atlas/issues/127
 - Ajout numéros de version dans le footer: https://github.com/inrae/diades.atlas/issues/112
+- Multi-users pour la page 4: https://github.com/inrae/diades.atlas/issues/133
 
 :stop_sign: **Blocages**
 
