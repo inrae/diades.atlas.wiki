@@ -14,7 +14,7 @@
 
 :stop_sign: **Blocages**
 
-- https://github.com/inrae/diades.atlas/issues/67
+- Utiliser la géométrie simplifiée de la BDD: https://github.com/inrae/diades.atlas/issues/67
 
 # 2022-06-02
 
