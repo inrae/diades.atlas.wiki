@@ -15,12 +15,15 @@
 - Userguide: https://github.com/inrae/diades.atlas/issues/90
 - Slides de la prez: https://github.com/inrae/diades.atlas/issues/110
 - Les instructions pour récupérer le package et l'utiliser pour des explorations: https://github.com/inrae/diades.atlas/issues/69
+- Nouvelle apparence des bulles d'aide: https://github.com/inrae/diades.atlas/issues/111
+- Sorties de simulation sur la page 4: https://github.com/inrae/diades.atlas/issues/127
 
 :stop_sign: **Blocages**
 
 - Utiliser la géométrie simplifiée de la BDD: https://github.com/inrae/diades.atlas/issues/67
 - Traduire les bulles d'aide: https://github.com/inrae/diades.atlas/issues/81
 - Suivi de l'application: https://github.com/inrae/diades.atlas/issues/88
+- Faut-il fixer les limites des mortalités, sachant la nouvelle apparence dans l'app: https://github.com/inrae/diades.atlas/issues/125
 
 # 2022-06-02
 
