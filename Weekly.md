@@ -22,6 +22,7 @@
 
 :stop_sign: **Blocages**
 
+- Ne peut-il y avoir qu'une seule personne à la fois sur l'app en prod? https://github.com/inrae/diades.atlas/issues/133
 - Utiliser la géométrie simplifiée de la BDD: https://github.com/inrae/diades.atlas/issues/67
 - Traduire les bulles d'aide: https://github.com/inrae/diades.atlas/issues/81
 - Suivi de l'application: https://github.com/inrae/diades.atlas/issues/88
