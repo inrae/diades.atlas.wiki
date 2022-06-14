@@ -17,7 +17,7 @@
 - Userguide: https://github.com/inrae/diades.atlas/issues/90
 - Slides de la prez: https://github.com/inrae/diades.atlas/issues/110
 - Les instructions pour récupérer le package et l'utiliser pour des explorations: https://github.com/inrae/diades.atlas/issues/69
-- Nouvelle apparence des bulles d'aide: https://github.com/inrae/diades.atlas/issues/111
+- [x] Nouvelle apparence des bulles d'aide: https://github.com/inrae/diades.atlas/issues/111
 - Sorties de simulation sur la page 4: https://github.com/inrae/diades.atlas/issues/127
 - Ajout numéros de version dans le footer: https://github.com/inrae/diades.atlas/issues/112
 - Multi-users pour la page 4: https://github.com/inrae/diades.atlas/issues/133
