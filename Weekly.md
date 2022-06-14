@@ -28,7 +28,7 @@
 - Utiliser la géométrie simplifiée de la BDD: https://github.com/inrae/diades.atlas/issues/67
 - Traduire les bulles d'aide: https://github.com/inrae/diades.atlas/issues/81
 - Suivi de l'application: https://github.com/inrae/diades.atlas/issues/88
-- Faut-il fixer les limites des mortalités, sachant la nouvelle apparence dans l'app: https://github.com/inrae/diades.atlas/issues/125
+- [x] Faut-il fixer les limites des mortalités, sachant la nouvelle apparence dans l'app: https://github.com/inrae/diades.atlas/issues/125
 
 :information_source: Informations
 
