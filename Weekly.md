@@ -1,3 +1,35 @@
+# En cours
+
+1 - :heavy_check_mark: Realised
+
+- Remplir et traduire les bulles d'aide: [issue 81](https://api.github.com/repos/inrae/diades.atlas/issues/81)
+- Presentation - Slides for the conference: [issue 110](https://api.github.com/repos/inrae/diades.atlas/issues/110)
+- [Livraisons] Meta: [issue 69](https://api.github.com/repos/inrae/diades.atlas/issues/69)
+- pb de simulation pour Chelon ramada.: [issue 137](https://api.github.com/repos/inrae/diades.atlas/issues/137)
+- Run the Shiny app locally without Mongo: [issue 141](https://api.github.com/repos/inrae/diades.atlas/issues/141)
+
+
+2 - :stop_sign: Blocked
+
+- Suivi de l'utilisation de l'application: [issue 88](https://api.github.com/repos/inrae/diades.atlas/issues/88)
+
+
+3 - :thumbsup: To validate
+
+- Remplir et traduire les bulles d'aide: [issue 81](https://api.github.com/repos/inrae/diades.atlas/issues/81)
+- [video - user guide] Create a user guide + associated short video : [issue 90](https://api.github.com/repos/inrae/diades.atlas/issues/90)
+- Presentation - Slides for the conference: [issue 110](https://api.github.com/repos/inrae/diades.atlas/issues/110)
+- [Livraisons] Meta: [issue 69](https://api.github.com/repos/inrae/diades.atlas/issues/69)
+- pb de simulation pour Chelon ramada.: [issue 137](https://api.github.com/repos/inrae/diades.atlas/issues/137)
+- Run the Shiny app locally without Mongo: [issue 141](https://api.github.com/repos/inrae/diades.atlas/issues/141)
+
+
+4 - :spiral_notepad: In progress
+
+- Page : Create new page with project information: [issue 17](https://api.github.com/repos/inrae/diades.atlas/issues/17)
+- Utiliser la géométrie simplifiée de la BDD: [issue 67](https://api.github.com/repos/inrae/diades.atlas/issues/67)
+- [Onglet 3] choix du scenario et des espèces: [issue 104](https://api.github.com/repos/inrae/diades.atlas/issues/104)
+
 # 2022-06-08 
 
 :heavy_check_mark: **Réalisé**
