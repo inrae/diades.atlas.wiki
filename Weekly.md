@@ -1,4 +1,42 @@
-# En cours
+:white_check_mark: Realised and validated
+
+- I'd like a footer with links: [issue 149 (closed)](https://github.com/inrae/diades.atlas/issues/149) - @PMHLambert
+- Run the Shiny app locally without Mongo: [issue 141 (closed)](https://github.com/inrae/diades.atlas/issues/141) - Not assigned
+- pb de simulation pour Chelon ramada.: [issue 137 (closed)](https://github.com/inrae/diades.atlas/issues/137) - Not assigned
+
+
+
+:stop_sign: Blocked
+
+- [Page 4] Fixer des limites pour les valeurs de mortalité: [issue 125](https://github.com/inrae/diades.atlas/issues/125) - @PMHLambert
+- [page 1] PopUp in the shape has clear information: [issue 153](https://github.com/inrae/diades.atlas/issues/153) - @PMHLambert
+
+
+:spiral_notepad: In progress
+
+- Future improvements: [issue 140](https://github.com/inrae/diades.atlas/issues/140) - Not assigned
+
+
+:thumbsup: Ready
+
+- Change "data-raw/altas_simulation.R" to use internal functions: [issue 138](https://github.com/inrae/diades.atlas/issues/138) - @PMHLambert
+- change in the welcome model "Welcome on DiadES Atlas!" to ""Welcome to DiadES Atlas!" in English: [issue 144](https://github.com/inrae/diades.atlas/issues/144) - @PMHLambert
+- [page 1] Remove division from choices in page 1: [issue 152](https://github.com/inrae/diades.atlas/issues/152) - Not assigned
+
+
+:seedling: New issues opened
+
+- [page 1] PopUp in the shape has clear information: [issue 153](https://github.com/inrae/diades.atlas/issues/153) - @PMHLambert
+- [page 1] Remove division from choices in page 1: [issue 152](https://github.com/inrae/diades.atlas/issues/152) - Not assigned
+- [page 4] There are 3 periods of mortality: [issue 151](https://github.com/inrae/diades.atlas/issues/151) - @PMHLambert
+- I'd like a footer with links: [issue 149 (closed)](https://github.com/inrae/diades.atlas/issues/149) - @PMHLambert
+- As user, I'd like to access the userguide on the application: [issue 148](https://github.com/inrae/diades.atlas/issues/148) - Not assigned
+- proposals after the Evora meeting: [issue 147](https://github.com/inrae/diades.atlas/issues/147) - Not assigned
+
+
+
+
+# 2022-12-20
 
 1 - :heavy_check_mark: Realised
 
