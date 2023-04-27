@@ -11,6 +11,7 @@
 - [ ] [page 1] add in the popup of rectangle, the division name
 - [ ] [page 1] Revise the Tagus geometry as a southern tributary is missing (Sorraia river)
 - [ ] [page 2] merge geometries to have the only 9 case studies #156 
+- [ ] [page 2} by default, present species by column
 
 ## Issue opened
 
@@ -36,7 +37,6 @@
 - [ ] [All] standardise name of species with latin_name (in italic) and local name to ease use for non-biologists. 
 
 - [ ] [Page 4] give order of magnitude for mortality in help popup
-- [ ] [page 2} by default, present species by column
 
 ## Realised  
 - [x] [All] add a "for any feedback, contact  diades@inrae.fr" in the orange flag with the precautionary messages
