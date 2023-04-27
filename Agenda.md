@@ -7,10 +7,13 @@
 - [ ] [page 1] Revise the Tagus geometry as a southern tributary is missing (Sorraia river)
 - [ ] [page 2] merge geometries to have the only 9 case studies #156 
 - [ ] [page 2} by default, present species by column
-
+- [ ] Il faudrait remettre la géométrie des pays sous les rectangle ICES en page 1 ?
+  - On l'avait retiré parce qu'elle n'est pas simplifiée
 ## Issue opened
 
-- [ ] **15min** [page 1] Remove division from choices in page 1: https://github.com/inrae/diades.atlas/issues/152
+- [ ] 153: traduire les popup
+  + Mettre à jour le schéma en conséquences
+- [ ] Corriger la page 2 avec la selection de BV non fonctionnelle
 - [ ] [Page 4] add a new period [1951-2000] to define  anthropogenic mortality #151
 - [ ] [Page 4] increment of .1 rather 1 when using the mouse wheel #125
 
@@ -34,6 +37,8 @@
 - [ ] [Page 4] give order of magnitude for mortality in help popup
 
 ## Realised  
+
+- [ ] **15min** [page 1] Remove division from choices in page 1: https://github.com/inrae/diades.atlas/issues/152
 - [x] [All] add a "for any feedback, contact  diades@inrae.fr" in the orange flag with the precautionary messages
 - [x] [page 1] replace "Catch at sea" in the Title par "Catch at sea by Portuguese, Spanish, French, English and Irish fleets" in the title => Table of traduction ?
 - [x] [page 1] display name of the geometry (not id), #153 
