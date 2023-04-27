@@ -1,13 +1,8 @@
 ## future improvments
 ## To realise by Patrick
 
-- [x] [page 1] replace "Catch at sea" in the Title par "Catch at sea by Portuguese, Spanish, French, English and Irish fleets" in the title => Table of traduction ?
-- [x] [page 1] display name of the geometry (not id), #153 
-- [x] [page 1] display the prevalance (and not the prevalence class) when clicking on the geometry #153
 - [ ] [page 1] translate 'prevalence'  and 'population status' in popup in the 4 languages
-- [x] [Page 1] replace basin_id by basin_name when clicking on the geometry #153
-- [x] [page 1] change color for low prevalence: explorer dans "data-raw/bb-pgae1"  et changer code dans "R/mod_a_first_fct" pour `tm_ocean`
-- [x] [page 1] change color for population status to avoid misinterpretation: explorer dans "data-raw/bb-pgae1"  et changer code dans "R/mod_a_first_fct" pour `tm_catchmment`
+
 - [ ] [page 1] add in the popup of rectangle, the division name
 - [ ] [page 1] Revise the Tagus geometry as a southern tributary is missing (Sorraia river)
 - [ ] [page 2] merge geometries to have the only 9 case studies #156 
@@ -40,7 +35,12 @@
 
 ## Realised  
 - [x] [All] add a "for any feedback, contact  diades@inrae.fr" in the orange flag with the precautionary messages
-
+- [x] [page 1] replace "Catch at sea" in the Title par "Catch at sea by Portuguese, Spanish, French, English and Irish fleets" in the title => Table of traduction ?
+- [x] [page 1] display name of the geometry (not id), #153 
+- [x] [page 1] display the prevalance (and not the prevalence class) when clicking on the geometry #153
+- [x] [Page 1] replace basin_id by basin_name when clicking on the geometry #153
+- [x] [page 1] change color for low prevalence: explorer dans "data-raw/bb-pgae1"  et changer code dans "R/mod_a_first_fct" pour `tm_ocean`
+- [x] [page 1] change color for population status to avoid misinterpretation: explorer dans "data-raw/bb-pgae1"  et changer code dans "R/mod_a_first_fct"  pour `tm_catchmment`
 
 
 
