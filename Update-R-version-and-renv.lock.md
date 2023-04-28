@@ -17,7 +17,7 @@
 * Upgrade R version in renv.lock
 ```
 - Launch the packages update from the RStudio graphical interface. Packages > Update tab.
-- You can also update {w3css} with
+- You can also update {w3css} with `remotes::install_github("ThinkR-open/w3css)`
 - Update renv.lock, but with the file dev/02_dev.R: Part "Dependencies" until "renv::snapshot()"
 - I wonder if you should also follow the lines of code right after, changing the package numbers to install from source the listed packages. 
     - To be executed from the line "packages <- ", to "purrr::imap()"
