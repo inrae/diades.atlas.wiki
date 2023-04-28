@@ -23,19 +23,32 @@
 
 - [ ] display simulation results by
 - selecting a species
-- select a RCP scenario
-- select a date
-- press button to show the results
+- selecting a RCP scenario
+- selecting a date
+- pressing button to show the results
+
+- [ ] display the HSI and abundance for a catchment
+- hovering and clicking the catchment
+
+- [ ] display the HSI and abundance for a catchment for a date
+- hovering and clicking the catchment
+- selecting a date
+- pressing button to show the results
+
 
 ** Page 4
 
 - [ ] run online simulation and display results by
 - selecting a species
-- select a RCP scenario
-- select a date
-- press button to run the simulation
+- selecting a RCP scenario
+- defining mortalities by country and period
+- pressing button to run the simulation
+
  
- 
+- [ ] explore an already executed simulation 
+- selecting a date
+- hovering and clicking a catchment
+
 
 
  
