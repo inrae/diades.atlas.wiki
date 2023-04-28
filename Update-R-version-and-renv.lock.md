@@ -3,6 +3,11 @@
     - Open the Shiny app in production
     - Describe a usage scenario, with screenshots of each page
     - We will reproduce this scenario after the update, to check that everything works the same
+- Create a release with a tag on 'main' from GitHub
+    - https://github.com/inrae/diades.atlas/releases
+    - Draft a new release
+    - Choose a tag: v0.3.1 (Ecrire soi-même la version en cours, avec un `v` devant)
+    - Release title: `V0.3.1 Before R upgrade` 
 - Mount the version number of the package under development in the DESCRIPTION file
     - I propose to mount a minor version: 0.3.1 => 0.3.2
 - Add a section in the NEWS.md file with the following text
