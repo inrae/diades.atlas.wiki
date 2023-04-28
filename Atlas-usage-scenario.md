@@ -1,5 +1,6 @@
 ** General
 - [ ] select language with up right button
+- [ ] display text when hovering the help bubble
 
 ** Page 1
 ![image](https://user-images.githubusercontent.com/32510306/235086336-e15e6ec0-8c0d-462d-94ec-f1467daea71f.png)
@@ -20,6 +21,7 @@
 - [ ] change the table orientation by pressing bottom button
 
 ** Page 3
+![Capture d’écran de 2023-04-28 11-23-33](https://user-images.githubusercontent.com/32510306/235109898-bdba9933-3e16-40fe-b2a9-c02484017981.png)
 
 - [ ] display simulation results by
 - selecting a species
@@ -35,8 +37,8 @@
 - selecting a date
 - pressing button to show the results
 
-
 ** Page 4
+![Capture d’écran de 2023-04-28 11-21-10](https://user-images.githubusercontent.com/32510306/235109249-85d0810b-3020-4731-b72d-ed487a1afee3.png)
 
 - [ ] run online simulation and display results by
 - selecting a species
@@ -44,11 +46,7 @@
 - defining mortalities by country and period
 - pressing button to run the simulation
 
- 
 - [ ] explore an already executed simulation 
 - selecting a date
 - hovering and clicking a catchment
 
-
-
- 
