@@ -11,8 +11,8 @@
   - On l'avait retiré parce qu'elle n'est pas simplifiée
 ## Issue opened
 
-- [ ] [Bloquant] **Corriger la page 2 avec la selection de BV non fonctionnelle**
-- [ ] 153: traduire les popup du leaflet de la page 1
+- [ ] [Bloquant] **Corriger la page 2 avec la selection de BV non fonctionnelle** => JS
+- [ ] 153: traduire les popup du leaflet de la page 1 => JS
   + Mettre à jour le schéma en conséquences
 - [ ] [Page 4] add a new period [1951-2000] to define  anthropogenic mortality #151
 - [ ] [Page 4] increment of .1 rather 1 when using the mouse wheel #125
