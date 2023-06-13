@@ -16,7 +16,9 @@
   + Mettre à jour le schéma en conséquences
 - [x] [Page 4] add a new period [1951-2000] to define  anthropogenic mortality #151
 - [ ] [Page 4] increment of .1 rather 1 when using the mouse wheel #125
+
 - [ ] runSimulation() use basin_id rather than basin_name (in projection all basins do not han a name)
+- [ ] runSimulation() calculate Ni0 from the median of the first Nmax
 
 ## Possibly
 - [ ] [page 1] add the latin name  in the content of the IUCN statut
