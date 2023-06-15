@@ -2,6 +2,7 @@
 ## To realise by Patrick
 
 - [ ] [page 1] translate 'prevalence'  and 'population status' in popup in the 4 languages
+- [ ] [page 1] add evaluation year in the IUCN table 
 
 - [x] [page 1] add in the popup of rectangle, the division name
 - [ ] [page 1] Revise the Tagus geometry as a southern tributary is missing (Sorraia river)
